@@ -1,0 +1,14 @@
+{
+  "repository_name": "payments-api",
+  "changed_files": ["services/payments.py", "api/routes.py"],
+  "files": [
+    {
+      "path": "services/payments.py",
+      "content": "import requests\n\ndef calculate_fee(amount: float) -> float:\n    return round(amount * 0.02, 2)\n\ndef settle_payment(amount: float, session):\n    session.execute('insert into payments values (1)')\n    return {'status': 'ok', 'fee': calculate_fee(amount)}\n"
+    },
+    {
+      "path": "api/routes.py",
+      "content": "from fastapi import FastAPI\napp = FastAPI()\n\n@app.get('/status')\ndef status():\n    return {'status': 'up'}\n"
+    }
+  ]
+}
