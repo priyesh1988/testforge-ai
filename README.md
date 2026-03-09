@@ -1,4 +1,4 @@
-# TestForge AI MVP
+# TestForge AI
 
 An AI-assisted MVP that reads Python production code, identifies likely test targets, and generates starter **unit**, **functional**, and **integration** tests with rationale and confidence scores.
 
