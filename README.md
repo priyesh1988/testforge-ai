@@ -120,9 +120,7 @@ Generated when database or outbound dependency patterns are detected.
 pytest -q
 ```
 
-## MVP limitations
-
-This is an MVP, so the generated tests are starter artifacts rather than fully executable production-grade suites.
+## limitations
 
 Current limitations:
 - Python only
@@ -131,14 +129,6 @@ Current limitations:
 - no sandboxed execution of generated tests yet
 - no automatic PR creation yet
 
-## Good next steps
-
-- add AST-level dependency graphing
-- add sandbox validation for generated tests
-- add repo cloning and file system scanning
-- add LLM provider abstraction for richer summaries and assertion synthesis
-- add PR comment bot integration
-- add coverage diffing and flaky test feedback loops
 
 ## License
 
